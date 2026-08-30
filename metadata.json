@@ -1,0 +1,10 @@
+{
+  "name": "HAND//FORCE — Gesture-Controlled Alien Defense",
+  "description": "A futuristic browser-based alien defense game controlled entirely by real-time webcam hand tracking and gestures. Your hands are the weapon.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
